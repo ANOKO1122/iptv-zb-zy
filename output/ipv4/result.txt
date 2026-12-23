@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-23 11:19:47,http://127.0.0.1:1/update_time.txt
+2026-12-23 21:51:18,http://127.0.0.1:1/update_time.txt
 
 📺央视频道,#genre#
 CCTV-1,http://113.90.154.189:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -7,37 +7,37 @@ CCTV-1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m
 CCTV-2,http://113.90.154.189:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-2,http://192.151.150.154/live/cctv2hd.m3u8
 CCTV-3,http://113.90.154.189:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-3,http://107.150.60.122/live/cctv3hd.m3u8
-CCTV-4,http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-3,http://222.223.41.27:8888/hls/3/index.m3u8
 CCTV-4,http://122.136.195.178:8085/hls/4/index.m3u8
+CCTV-4,http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-5,http://113.90.154.189:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-5,http://113.90.154.189:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-5,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
-CCTV-5+,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
-CCTV-5+,http://107.150.60.122/live/cctv5p.m3u8
+CCTV-5+,http://45.192.97.170:8880/play/1837.m3u8
+CCTV-5+,http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 CCTV-6,http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV-6,http://173.208.212.130:8181/720p/cctv6.m3u8
+CCTV-6,http://173.208.212.130:8181/1080p/cctv6.m3u8
 CCTV-7,http://113.90.154.189:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-7,http://122.136.195.178:8085/hls/7/index.m3u8
+CCTV-7,http://74.91.26.218:82/live/cctv7hd.m3u8
 CCTV-8,http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-8,http://sagrad.org:8181/3m1080p/cctv8.m3u8
 CCTV-9,http://113.90.154.189:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-9,http://74.91.26.218:82/live/cctv9hd.m3u8
+CCTV-9,http://121.57.88.206:898/hls/9/index.m3u8
 CCTV-10,http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-10,http://122.136.195.178:8085/hls/10/index.m3u8
 CCTV-11,http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-11,http://219.147.245.238:25480/newlive/live/hls/12/live.m3u8
 CCTV-12,http://45.192.97.170:8880/play/1657.m3u8
-CCTV-12,http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
+CCTV-12,http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV-13,http://113.90.154.189:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-13,http://45.192.97.170:8880/play/1844.m3u8
 CCTV-14,http://122.136.195.178:8085/hls/14/index.m3u8
-CCTV-14,http://153.0.171.163:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-14,http://45.192.97.170:8880/play/1845.m3u8
 CCTV-15,http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-15,http://192.151.150.154/live/cctv15hd.m3u8
 CCTV-16,http://122.136.195.178:8085/hls/16/index.m3u8
-CCTV-16,http://192.151.150.154/live/cctv164k.m3u8
-CCTV-17,http://122.136.195.178:8085/hls/17/index.m3u8
+CCTV-16,http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 CCTV-17,http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-17,http://122.136.195.178:8085/hls/17/index.m3u8
 CGTN,http://t.061899.xyz/tl/tl.php?id=cgtn
 
 🐦凤凰频道,#genre#
